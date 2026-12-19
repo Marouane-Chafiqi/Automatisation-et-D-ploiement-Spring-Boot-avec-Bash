@@ -38,3 +38,7 @@ Navigateur : http://localhost:8085  –  API : http://localhost:8085/api/tasks
 - **`deploy.sh` arrête d’abord l’ancienne version** : sinon le port 8085 est déjà occupé et la nouvelle version plante.
 - **Dépendance Actuator ajoutée** : `/actuator/health` n’existe pas sans elle.
 - **Scripts indépendants du dossier courant** : ils se placent eux-mêmes à la racine du projet.
+## ScreenShots
+<img width="153" height="69" alt="Capture d&#39;écran 2026-12-19 013624" src="https://github.com/user-attachments/assets/438549d5-dbbc-484d-b24a-0fbb244c8288" />
+<img width="256" height="268" alt="Capture d&#39;écran 2026-12-19 013637" src="https://github.com/user-attachments/assets/cdea220c-0c7b-4db2-aab2-82ce8e48f611" />
+<img width="227" height="169" alt="Capture d&#39;écran 2026-12-19 013650" src="https://github.com/user-attachments/assets/eac9c8e5-8da1-42a4-b8c4-052427918721" />
